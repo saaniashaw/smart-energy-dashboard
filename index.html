@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Energy Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+<header>
+  <h1>⚡ Smart Energy Consumption Dashboard</h1>
+  <button id="toggle-dark">🌙 Dark Mode</button>
+</header>
+
+<main>
+  <section class="cards">
+    <div class="card">
+      <h2>Current Usage</h2>
+      <p id="current-usage">0 kWh</p>
+    </div>
+    <div class="card">
+      <h2>Estimated Bill</h2>
+      <p id="bill">₹0</p>
+    </div>
+  </section>
+  <section class="chart-container">
+    <h2>Daily Consumption</h2>
+    <canvas id="dailyChart"></canvas>
+  </section>
+  <section class="chart-container">
+    <h2>Weekly Consumption</h2>
+    <canvas id="weeklyChart"></canvas>
+  </section>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
